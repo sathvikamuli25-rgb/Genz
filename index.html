@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GenZ — Vibe Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <div class="logo-mark">GZ</div>
+        <span>GENZ</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#how">How it works</a>
+        <a href="#about">About</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            ✦ VIBE ANALYZER
+        </div>
+
+        <h1>
+            HOW <span>GEN Z</span><br>
+            IS YOUR VIBE?
+        </h1>
+
+        <p>
+            Drop your message. Let's decode your internet energy.
+        </p>
+
+
+        <div class="analyzer">
+
+            <div class="analyzer-top">
+
+                <span>YOUR MESSAGE</span>
+
+                <span class="live">
+                    <i></i> LIVE
+                </span>
+
+            </div>
+
+
+            <textarea
+                id="message"
+                maxlength="500"
+                placeholder="Try something like: bro this movie was fire 😭 no cap..."
+            ></textarea>
+
+
+            <div class="bottom">
+
+                <span id="counter">0 / 500</span>
+
+                <button onclick="analyze()">
+                    ANALYZE
+                    <b>→</b>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="floating floating-one">
+        😭
+        <small>emotion detected</small>
+    </div>
+
+    <div class="floating floating-two">
+        🔥
+        <small>vibe detected</small>
+    </div>
+
+</section>
+
+
+<!-- RESULT -->
+
+<section id="result" class="result-section hidden">
+
+    <div class="result-container">
+
+        <div class="result-emoji" id="resultEmoji">
+            🔥
+        </div>
+
+        <div class="result-info">
+
+            <small>ANALYSIS COMPLETE</small>
+
+            <h2 id="resultTitle">
+                CERTIFIED GEN Z
+            </h2>
+
+            <p id="resultDescription">
+                Your message is giving maximum Gen Z energy.
+            </p>
+
+
+            <div class="score">
+
+                <div class="score-number">
+                    <span id="score">0</span>%
+                </div>
+
+                <div class="bar">
+                    <div id="barFill"></div>
+                </div>
+
+                <small>GEN Z SCORE</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="features">
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                💬
+            </div>
+
+            <div>
+                <h3>Gen-Z Slang</h3>
+
+                <p id="slangResult">
+                    None detected
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                😂
+            </div>
+
+            <div>
+                <h3>Emoji Energy</h3>
+
+                <p id="emojiResult">
+                    No emoji detected
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                ⚡
+            </div>
+
+            <div>
+                <h3>Internet Language</h3>
+
+                <p id="internetResult">
+                    Standard language
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <button class="again" onclick="resetDetector()">
+        ↻ Analyze Another
+    </button>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+
+<section class="how" id="how">
+
+    <div class="section-title">
+
+        <small>THE PROCESS</small>
+
+        <h2>
+            Three steps.
+            <em>One vibe check.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="steps">
+
+        <div class="step">
+
+            <span>01</span>
+
+            <div class="step-icon">
+                ⌨️
+            </div>
+
+            <h3>Type it</h3>
+
+            <p>
+                Enter any message, caption, comment or text.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>02</span>
+
+            <div class="step-icon">
+                🔍
+            </div>
+
+            <h3>Analyze it</h3>
+
+            <p>
+                Our browser-based detector checks your writing style.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>03</span>
+
+            <div class="step-icon">
+                ✨
+            </div>
+
+            <h3>Get your vibe</h3>
+
+            <p>
+                See your Gen Z score and detected patterns.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div>
+
+        <small>ABOUT THE PROJECT</small>
+
+        <h2>
+            It's not about<br>
+            <em>your age.</em>
+        </h2>
+
+    </div>
+
+    <p>
+        This tool analyzes writing style and identifies patterns
+        commonly associated with Gen-Z internet language.
+        It does not determine a person's actual age or generation.
+    </p>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="logo">
+        <div class="logo-mark">GZ</div>
+        <span>GENZ</span>
+    </div>
+
+    <p>
+        Built for vibes, slang & internet language.
+    </p>
+
+    <span>
+        © 2026 GenZ Detector
+    </span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
